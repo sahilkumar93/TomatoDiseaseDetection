@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+**/venv/
+**/.venv/
+.env
+.ipynb_checkpoints/
+*.log
+.DS_Store
+app_details.txt
+project_files.txt
